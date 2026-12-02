@@ -8,7 +8,7 @@ The published package is `weatherkit-doomfish`; the Rust library crate is import
 
 ```toml
 [dependencies]
-weatherkit-doomfish = "0.4.3"
+weatherkit-doomfish = "0.4.4"
 ```
 
 ## Requirements
